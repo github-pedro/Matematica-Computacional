@@ -1,0 +1,82 @@
+---
+title: "Desafio das Vendas"
+subtitle: Lições na linguagem R
+author:
+  - name: Pedro Paulo Oliveira e Leticia Araújo Costa
+    email: EMAIL ALUNO
+    affiliation: 
+      - id: Faculdade SENAC DF
+        name: Faculdade SENAC DF
+date: last-modified
+date-format: "DD/MM/YYYY"
+format:
+  html:
+    code-fold: show
+    page-layout: full
+    code-summary: "Ocultar/mostrar"
+    code-copy: true
+    number-sections: false
+    toc: true
+    toc-depth: 4
+    toc-location: left
+    toc-title: Sumário
+    title-block-banner: "#057bb4"
+    embed-resources: true
+    css: styles.css
+  pdf:
+    include-in-header: 
+      text: |
+execute:
+  warning: false
+  echo: true
+  eval: true
+  message: false
+editor: source
+editor_options: 
+  chunk_output_type: inline
+reference-location: margin
+---
+
+## Desafio das vendas
+
+## Tarefa 1: Criar as matrizes do primeiro trimeste
+
+```{r}
+# Criando Matriz de vendas
+
+#Janeiro
+j <- matrix(c(50, 45, 60, 30, 35, 40), nrow = 3, ncol=2)
+j
+#Fevereiro
+f <- matrix(c(55, 48, 62, 32, 38, 41), nrow = 3, ncol=2)
+f
+#Março
+m <- matrix(c(60, 50, 65, 35, 40, 45), nrow = 3, ncol=2)
+m
+
+
+
+```
+
+## Tarefa 2: Calcular o total de vendas do primeiro trismestre
+
+```{r}
+total_primeiro_trimestre <- j + f + m
+total_primeiro_trimestre
+```
+
+## Tarefa 3: Calcular a diferença
+
+```{r}
+diferenca <- j - m
+diferenca
+```
+
+
+## Tarefa 4: calcular a projeção de vendas do segundo trimentre
+
+```{r}
+projecao_vendas <- total_primeiro_trimestre*1.10
+projecao_vendas
+```
+
